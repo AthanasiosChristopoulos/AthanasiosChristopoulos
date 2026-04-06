@@ -1,6 +1,6 @@
 # Hi, I'm Athanasios Christopoulos
 
-Recently completed all academic requirements of my Electrical and Computer Engineering studies at the Technical University of Crete, with a strong focus on software engineering. Interested in backend systems, distributed applications, and building real-world software.
+Recently completed all academic requirements of my Electrical and Computer Engineering studies at the Technical University of Crete, with a strong focus on software engineering. Interested in applying my technical background to real-world software and engineering projects.
 
 ## Featured Projects
 
